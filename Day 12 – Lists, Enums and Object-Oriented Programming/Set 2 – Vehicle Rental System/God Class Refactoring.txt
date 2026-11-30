@@ -1,0 +1,13 @@
+God Class Refactoring
+
+A God class is a class that performs too many responsibilities, such as managing rentals, calculating bills and printing reports.
+
+In this project, these responsibilities are separated into different classes:
+
+- Rental: Stores rental details and calculates the rental amount.
+- BillingService: Calculates the total rental revenue.
+- RentalReport: Displays rental information and billing reports.
+
+This refactoring follows the Single Responsibility Principle (SRP), which states that a class should have one main responsibility.
+
+Separating these responsibilities makes the program easier to maintain, test and extend.

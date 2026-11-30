@@ -1,0 +1,9 @@
+Composition vs Inheritance
+
+Inheritance is used when one class is a specialized version of another class. In this vehicle rental system, Car, Bike and Van inherit from the Vehicle class because all three are types of vehicles.
+
+Composition is used when one class contains or works with objects of other classes. The Rental class has a Vehicle object and a Customer object. This represents a HAS-A relationship.
+
+Composition is preferred for the Rental class because a rental uses a vehicle and belongs to a customer. A Rental is not a type of Vehicle or Customer.
+
+Both inheritance and composition help create a reusable and organized application.
