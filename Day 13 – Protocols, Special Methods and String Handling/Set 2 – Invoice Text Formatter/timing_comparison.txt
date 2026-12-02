@@ -1,0 +1,29 @@
+Set 2 – Invoice Text Formatter
+
+String Performance Comparison
+
+Number of line items: 1000
+
+Methods tested:
+
+1. String concatenation using +=
+2. String joining using ''.join()
+3. String building using io.StringIO
+
+Timing Results:
+
+| Method | Execution Time |
+|---|---|
+| += | Enter actual output here |
+| join() | Enter actual output here |
+| StringIO | Enter actual output here |
+
+Observation:
+
+All three methods successfully generated the same invoice text.
+
+The += method repeatedly creates new strings during concatenation. The join() method combines multiple strings efficiently in one operation. StringIO provides a file-like way to build strings using write().
+
+Conclusion:
+
+For joining a collection of strings, join() is generally an efficient choice. StringIO is also useful when building text progressively. The actual timings may vary depending on the system and execution environment.

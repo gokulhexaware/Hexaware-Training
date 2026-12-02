@@ -1,0 +1,40 @@
+Set 3 – Attendance Report Generator
+
+1. Equality and Hashing
+
+The Learner and Course classes use __eq__ and __hash__ methods to compare objects based on their unique IDs.
+
+Two learners with the same learner ID are considered equal. Similarly, two courses with the same course ID are considered equal.
+
+This allows Python dictionaries to use these objects as keys and prevents duplicate keys.
+
+2. String Formatting
+
+The attendance report uses different string methods.
+
+ljust() aligns text to the left.
+rjust() aligns text to the right.
+center() places the report title in the centre.
+format() displays numbers and percentages in the required format.
+
+3. String Immutability
+
+Python strings are immutable, which means their original values cannot be changed after creation.
+
+String methods such as strip(), split() and upper() return new strings instead of modifying the original string.
+
+4. Frozen Dataclass
+
+AttendanceRecord uses @dataclass(frozen=True).
+
+This makes its fields immutable after object creation. When an attempt is made to modify a field, Python raises FrozenInstanceError.
+
+5. Staticmethod and Classmethod
+
+The staticmethod validate_learner_id() checks whether a learner ID follows the required format.
+
+The classmethod from_dictionary() creates a Learner object using values from a dictionary.
+
+Conclusion:
+
+This project demonstrates object comparison, dictionary keys, string formatting, attendance validation and immutable dataclasses using Python.

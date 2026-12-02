@@ -1,0 +1,25 @@
+Set 1 – Customer Master De-duplication
+
+Explanation of __eq__ and __hash__ consistency
+
+In this program, the Customer class uses the email address to identify each customer uniquely.
+
+The __eq__ method compares two customer objects based on their normalized email addresses. Before comparison, email addresses are converted to lowercase and extra spaces are removed.
+
+The __hash__ method generates a hash value using the same normalized email address.
+
+Both methods are important when storing customer objects in a Python set. If two customers have the same email address, Python considers them equal and removes the duplicate entry.
+
+For example:
+- ASHA@gmail.com
+- asha@gmail.com
+
+Both email addresses become asha@gmail.com after normalization. Therefore, they are treated as the same customer.
+
+Important rule:
+If two objects are equal according to __eq__, they must return the same hash value through __hash__.
+
+This ensures correct duplicate removal when using sets and dictionaries.
+
+Conclusion:
+Using __eq__ and __hash__ together helps maintain unique customer records and prevents duplicate entries in the CRM system.
