@@ -1,0 +1,13 @@
+RETAIL INVENTORY MANAGER - COLLECTION NOTES
+1. DICTIONARY (dict)
+A dictionary stores inventory products using SKU as the key. It provides quick product lookup and supports adding, updating and removing products.
+2. TUPLE KEY
+A tuple key is used to sort products by category, stock quantity in descending order and product name in alphabetical order.
+3. TOTAL_ORDERING
+The total_ordering decorator reduces the need to implement every comparison method. The Product class uses __eq__ and __lt__ to support comparisons and sorting.
+4. DEQUE
+A deque with maxlen=10 stores the latest ten stock movements. Older entries are automatically removed when new movements are added.
+5. GENERIC REPOSITORY
+TypeVar and Generic are used to create a reusable Repository class. The same class manages both Product and Supplier objects.
+6. INTEGER CACHING
+Integer caching demonstrates how Python may reuse certain integer objects. The == operator compares values, while the is operator checks object identity.
