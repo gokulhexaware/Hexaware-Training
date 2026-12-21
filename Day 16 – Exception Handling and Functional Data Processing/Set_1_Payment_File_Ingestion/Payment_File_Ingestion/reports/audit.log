@@ -1,0 +1,66 @@
+Line 2: Missing column: 'payment_id'
+Line 3: Missing column: 'payment_id'
+Line 4: Missing column: 'payment_id'
+Line 5: Missing column: 'payment_id'
+Line 6: Missing column: 'payment_id'
+Line 7: Missing column: 'payment_id'
+Line 8: Missing column: 'payment_id'
+Line 9: Missing column: 'payment_id'
+Line 10: Missing column: 'payment_id'
+Line 11: Missing column: 'payment_id'
+Line 12: Missing column: 'payment_id'
+Line 13: Missing column: 'payment_id'
+Line 14: Missing column: 'payment_id'
+Line 15: Missing column: 'payment_id'
+Line 16: Missing column: 'payment_id'
+Line 17: Missing column: 'payment_id'
+Line 18: Missing column: 'payment_id'
+Line 19: Missing column: 'payment_id'
+Line 20: Missing column: 'payment_id'
+Line 21: Missing column: 'payment_id'
+Line 22: Missing column: 'payment_id'
+Line 23: Missing column: 'payment_id'
+Line 2: Missing column: 'payment_id'
+Line 3: Missing column: 'payment_id'
+Line 4: Missing column: 'payment_id'
+Line 5: Missing column: 'payment_id'
+Line 6: Missing column: 'payment_id'
+Line 7: Missing column: 'payment_id'
+Line 8: Missing column: 'payment_id'
+Line 9: Missing column: 'payment_id'
+Line 10: Missing column: 'payment_id'
+Line 11: Missing column: 'payment_id'
+Line 12: Missing column: 'payment_id'
+Line 13: Missing column: 'payment_id'
+Line 14: Missing column: 'payment_id'
+Line 15: Missing column: 'payment_id'
+Line 16: Missing column: 'payment_id'
+Line 17: Missing column: 'payment_id'
+Line 18: Missing column: 'payment_id'
+Line 19: Missing column: 'payment_id'
+Line 20: Missing column: 'payment_id'
+Line 21: Missing column: 'payment_id'
+Line 22: Missing column: 'payment_id'
+Line 23: Missing column: 'payment_id'
+Line 11: Invalid amount for payment 10
+Line 21: Invalid amount for payment 20
+Line 31: Invalid payment mode: WALLET
+Line 41: Invalid amount for payment 40
+Line 51: Invalid amount for payment 50
+Line 61: Invalid payment mode: WALLET
+Line 71: Invalid amount for payment 70
+Line 81: Invalid amount for payment 80
+Line 91: Invalid payment status: PENDING
+Line 101: Invalid amount for payment 100
+Line 121: Invalid payment status: PENDING
+Line 11: Invalid amount for payment 10
+Line 21: Invalid amount for payment 20
+Line 31: Invalid payment mode: WALLET
+Line 41: Invalid amount for payment 40
+Line 51: Invalid amount for payment 50
+Line 61: Invalid payment mode: WALLET
+Line 71: Invalid amount for payment 70
+Line 81: Invalid amount for payment 80
+Line 91: Invalid payment status: PENDING
+Line 101: Invalid amount for payment 100
+Line 121: Invalid payment status: PENDING

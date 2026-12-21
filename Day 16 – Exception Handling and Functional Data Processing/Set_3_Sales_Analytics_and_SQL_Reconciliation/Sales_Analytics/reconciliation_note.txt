@@ -1,0 +1,26 @@
+
+PYTHON AND SQL RECONCILIATION NOTE
+
+The sales analytics were implemented in Python using comprehensions, generator expressions, itertools, Counter and statistics.mean.
+
+The same sample sales records were used for comparison with SQL Server.
+
+The revenue calculation uses price multiplied by quantity. Both Python and SQL exclude records with missing prices from the analytics.
+
+One record, order 1026, contains a missing price. Python raises and catches a custom DataQualityError for this record. The error is reported and the processing pipeline continues with the remaining valid records.
+
+The results for category revenue, top customers, high and low value orders, monthly sales, repeat customers and average basket value were compared.
+
+The results match because both implementations use the same input records, calculation formula and grouping conditions.
+
+WHEN A LOOP IS BETTER THAN A COMPREHENSION
+
+Comprehensions are useful for simple filtering and transforming data. They make code shorter and readable.
+
+A normal loop is better when the operation contains multiple validation steps, exception handling, logging or complex business rules.
+
+In this assignment, a loop is used while reading CSV records because each row requires validation and error handling. Comprehensions are used for straightforward analytics.
+
+CONCLUSION
+
+Python and SQL Server produced matching results for the valid sales records. The custom DataQualityError ensured that invalid data was reported without stopping the complete analytics process.

@@ -1,0 +1,22 @@
+
+SERVER LOG ANALYSIS COMPARISON
+
+Comprehension approach
+
+The comprehension-based approach filters the records in a single expression. It is concise and easy to understand when the filtering condition is simple.
+
+Explicit loop approach
+
+The loop-based approach checks each record and appends matching records to a separate list. It is more suitable when several conditions, additional processing or debugging steps are required.
+
+Memory usage
+
+Both approaches create a list containing the matching records, so their output memory usage is similar. A generator expression is more memory-efficient when records only need to be processed one at a time.
+
+Performance
+
+Execution time can vary depending on the data and system. The program measures both approaches using perf_counter() with 100,000 records.
+
+Conclusion
+
+Comprehensions are suitable for straightforward filtering and transformation. Explicit loops are preferable when the processing logic becomes complex or requires multiple operations.

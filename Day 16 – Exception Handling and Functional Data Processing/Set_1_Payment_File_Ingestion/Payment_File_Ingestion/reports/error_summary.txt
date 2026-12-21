@@ -1,0 +1,27 @@
+PAYMENT FILE INGESTION REPORT
+============================
+
+Valid payments: 189
+Failed payments: 11
+
+FAILURES BY ERROR TYPE
+InvalidAmountError: 7
+ReconciliationError: 2
+ValidationError: 2
+
+TOTAL SUCCESSFUL AMOUNT BY PAYMENT MODE
+NETBANKING: 141250.00
+UPI: 139000.00
+
+FAILED ROW DETAILS
+Line 11 | InvalidAmountError | Invalid amount for payment 10
+Line 21 | InvalidAmountError | Invalid amount for payment 20
+Line 31 | ValidationError | Invalid payment mode: WALLET
+Line 41 | InvalidAmountError | Invalid amount for payment 40
+Line 51 | InvalidAmountError | Invalid amount for payment 50
+Line 61 | ValidationError | Invalid payment mode: WALLET
+Line 71 | InvalidAmountError | Invalid amount for payment 70
+Line 81 | InvalidAmountError | Invalid amount for payment 80
+Line 91 | ReconciliationError | Invalid payment status: PENDING
+Line 101 | InvalidAmountError | Invalid amount for payment 100
+Line 121 | ReconciliationError | Invalid payment status: PENDING

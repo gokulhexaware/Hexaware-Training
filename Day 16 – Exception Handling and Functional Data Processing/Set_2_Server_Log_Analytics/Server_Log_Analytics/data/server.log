@@ -1,0 +1,23 @@
+
+2026-12-21 09:00:10|INFO|Auth|120|User login successful
+2026-12-21 09:01:15|ERROR|Payment|450|Payment gateway timeout
+2026-12-21 09:02:20|INFO|Order|180|Order created
+2026-12-21 09:05:30|ERROR|Auth|320|Authentication failed
+2026-12-21 09:10:40|WARNING|Payment|250|Payment retry started
+2026-12-21 09:15:50|ERROR|Order|600|Order processing failed
+2026-12-21 09:20:10|INFO|Auth|100|Session created
+2026-12-21 09:25:15|ERROR|Payment|700|Payment declined
+2026-12-21 09:30:20|INFO|Order|200|Order completed
+2026-12-21 09:35:25|ERROR|Auth|380|Token validation failed
+2026-12-21 10:00:10|ERROR|Payment|550|Gateway unavailable
+2026-12-21 10:05:15|INFO|Auth|150|Login successful
+2026-12-21 10:10:20|ERROR|Order|800|Inventory update failed
+2026-12-21 10:15:25|WARNING|Payment|300|Retry scheduled
+2026-12-21 10:20:30|ERROR|Auth|420|Invalid session
+2026-12-21 10:25:35|INFO|Order|220|Order updated
+2026-12-21 10:30:40|ERROR|Payment|650|Transaction failed
+2026-12-21 10:35:45|INFO|Auth|130|Logout successful
+2026-12-21 10:40:50|ERROR|Order|500|Order validation failed
+2026-12-21 10:45:55|INFO|Payment|190|Payment completed
+INVALID LOG RECORD
+2026-12-21 10:50:10|ERROR|Auth|not-a-number|Invalid response time
